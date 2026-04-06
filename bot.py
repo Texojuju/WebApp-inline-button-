@@ -2,7 +2,7 @@ from telegram import InlineKeyboardButton, InlineKeyboardMarkup, Update, WebAppI
 from telegram.ext import ApplicationBuilder, CommandHandler, ContextTypes
 import os
 
-TOKEN = os.getenv("8711105956:AAFYMR3Peg_dLGKFZsj5exjwRXiXcppNlcU")
+TOKEN = os.getenv("8711105956:AAFYMR3Peg_dLGKFZsj5exjwRXiXcppNlcU") 
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     keyboard = [
